@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPv4</title>
+</head>
+<body>
+    <h1>VALID IPv4</h1>
+    <form class="f">
+        ENTER THE NAME: <input type="text"  required>
+        <br>
+        <br>
+        ENTER THE IPv4: <input type="text" name="" id="ip4" placeholder="000.000.000.000" required>
+        <br>
+        <br>
+        <input type="submit" value="Submit" onclick="abc()">
+    </form>
+    <script>
+        function abc() {
+            var ip4 = document.getElementById("ip4");
+            var vip = /^(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$/;
+
+            if (ip4.value.match(vip)) {
+                alert("SUCCESSFULL");
+                return true;
+            } else {
+                alert("INVALID IPv4");
+                return false;
+            }
+        }
+    </script>
+</html>
